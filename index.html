@@ -346,6 +346,19 @@ button.cp:hover{box-shadow:var(--sh2)}
 .mutc{color:var(--ink2);font-weight:600}
 #v-stories .center.gtop .stories{margin-top:8px}
 @media(max-width:640px){.dnav{width:40px;height:40px}.dcard{border-radius:14px}.mutc{display:none!important}}
+/* spot review */
+.ring .rn{position:absolute;right:-9px;top:-9px;width:22px;height:22px;border-radius:50%;background:var(--ok);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;box-shadow:0 0 0 2px #fff}
+.ring.miss .rn{background:var(--bad)}
+.xm{position:absolute;transform:translate(-50%,-50%);z-index:3;pointer-events:none;width:22px;height:22px;border-radius:50%;background:rgba(194,65,12,.9);color:#fff;font-size:16px;font-weight:800;line-height:22px;text-align:center;box-shadow:0 0 0 2px #fff;opacity:.0;transition:opacity .3s}
+.xm{animation:xin .3s var(--pop) both}.xm{opacity:.55}.xm.show{opacity:1}
+@keyframes xin{from{transform:translate(-50%,-50%) scale(.3)}}
+#v-spot .hintline .legend{display:inline-flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.lg{display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 12px 0 5px;border-radius:999px;background:#fff;box-shadow:var(--sh);font-size:12.5px;font-weight:600;color:var(--ink)}
+.lg b{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:11px;background:var(--ok)}
+.lg.no b,.lg.x b{background:var(--bad)}
+.lg em{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ok)}
+.lg.no em{color:var(--bad)}
+@media(max-width:640px){.lg{height:26px;font-size:11px;padding-right:9px}.lg em{display:none}.ring .rn{width:18px;height:18px;font-size:10px;right:-7px;top:-7px}}
 </style>
 </head>
 <body>
@@ -547,7 +560,7 @@ const Spot={round:store.get('spotRound',0),found:[],tries:0,el:0,last:0,timer:nu
   left(){return Math.max(0,LIMIT-this.el)},
   start(r){
     this.stop();this.round=((r??this.round)+SPOT.length)%SPOT.length;store.set('spotRound',this.round);
-    this.found=[];this.tries=0;this.over=false;this.el=0;this.last=performance.now();
+    this.found=[];this.misses=[];this.tries=0;this.over=false;this.el=0;this.last=performance.now();
     renderSpot();
     this.timer=setInterval(()=>{
       const now=performance.now(),dt=(now-this.last)/1000;this.last=now;
@@ -561,14 +574,16 @@ const Spot={round:store.get('spotRound',0),found:[],tries:0,el:0,last:0,timer:nu
     if(this.over)return;this.over=true;this.stop();paintTimer();
     const R=SPOT[this.round],secs=this.el.toFixed(1),root=$('#v-spot'),last=this.round===SPOT.length-1;
     if(win){this.cleared++;const d=store.get('spotDone',[]);if(!d.includes(R.id)){d.push(R.id);store.set('spotDone',d)}}
-    else R.diffs.forEach((d,i)=>{if(!this.found.includes(i))$$('.pane').forEach(p=>mark(p,d,true))});
+
     const next=()=>last?this.finale():this.start(this.round+1);
     const acts=[{label:'Play again',icon:'redo',fn:()=>this.start(this.round)},{label:'All games',icon:'grid',fn:()=>backHome()}];
-    const lacts=[{label:'See answers',icon:'eye',pri:true,fn:()=>{const b=$('#skip');b.classList.add('dk');b.innerHTML=(last?'Finish':'Next round')+' '+ic('arrow');b.onclick=()=>{S.click();next()};b.setAttribute('aria-label',last?'Finish':'Next round');$('#hint').textContent='Circled in orange: the ones you missed.';b.focus({preventScroll:true})}},...acts];
+    const see={label:'See answers',icon:'eye',pri:true,fn:()=>reviewSpot(next,last)};
+    const lacts=[see,...acts],wacts=[{...see,pri:false},...acts];
+    const wrong=this.misses.length,wl=wrong?` · ${wrong} wrong tap${wrong===1?'':'s'}`:'';
     setTimeout(()=>{
       if(win){S.done();confetti()}else S.wrong();
-      stamp(root,win?{text:'ROUND CLEAR',cls:'green',line:`<b>${secs}s</b> · ${this.tries} tap${this.tries===1?'':'s'} · 3 of 3`,tap:last?'Tap anywhere to finish':'Tap anywhere for the next round',acts,onContinue:next}
-        :{text:skipped?'SKIPPED':'TIME’S UP',cls:'red',soft:true,line:`Found <b>${this.found.length} of 3</b>`,tap:last?'Tap anywhere to finish':'Tap anywhere for the next round',acts:lacts,onContinue:next});
+      stamp(root,win?{text:'ROUND CLEAR',cls:'green',line:`<b>${secs}s</b> · 3 of 3${wl}`,tap:last?'Tap anywhere to finish':'Tap anywhere for the next round',acts:wacts,onContinue:next}
+        :{text:skipped?'SKIPPED':'TIME’S UP',cls:'red',soft:true,line:`Found <b>${this.found.length} of 3</b>${wl}`,tap:last?'Tap anywhere to finish':'Tap anywhere for the next round',acts:lacts,onContinue:next});
     },win?450:250);
   },
   finale(){
@@ -615,10 +630,22 @@ function sizePanes(){
   $('#pair').style.flexDirection=stack?'column':'row';
   $$('#v-spot .pane').forEach(p=>{p.style.width=w+'px';p.style.height=h+'px'});
 }
-function mark(pane,d,miss){
+function mark(pane,d,miss,n){
   const W=pane.clientWidth,H=pane.clientHeight,r=Math.max(d.rx*W,d.ry*H,12)+9;
-  const m=document.createElement('span');m.className='ring'+(miss?' miss':'');
+  const m=document.createElement('span');m.className='ring'+(miss?' miss':'');if(n)m.innerHTML=`<b class="rn">${n}</b>`;
   Object.assign(m.style,{left:d.x*100+'%',top:d.y*100+'%',width:r*2+'px',height:r*2+'px'});pane.append(m);
+}
+function reviewSpot(next,last){
+  const R=SPOT[Spot.round];
+  $$('#v-spot .ring').forEach(r=>r.remove());
+  R.diffs.forEach((d,i)=>$$('#v-spot .pane').forEach(p=>mark(p,d,!Spot.found.includes(i),i+1)));
+  $$('#v-spot .xm').forEach(x=>x.classList.add('show'));
+  $('#v-spot').classList.add('review');
+  const b=$('#skip');b.classList.add('dk');b.innerHTML=(last?'Finish':'Next round')+' '+ic('arrow');b.onclick=()=>{S.click();next()};b.setAttribute('aria-label',last?'Finish':'Next round');
+  const wrong=Spot.misses.length;
+  $('#hint').innerHTML=`<span class="legend">${R.diffs.map((d,i)=>{const ok=Spot.found.includes(i);return `<span class="lg ${ok?'ok':'no'}"><b>${i+1}</b>${esc(d.label)}<em>${ok?'found':'missed'}</em></span>`}).join('')}${wrong?`<span class="lg x"><b>×</b>${wrong} wrong tap${wrong===1?'':'s'}</span>`:''}</span>`;
+  say('Answers: '+R.diffs.map((d,i)=>`${i+1}, ${d.label}, ${Spot.found.includes(i)?'found':'missed'}`).join('; ')+(wrong?`. ${wrong} wrong taps marked with a cross.`:''));
+  b.focus({preventScroll:true});
 }
 function floatAt(pane,x,y,html,color,dist=54){
   const f=document.createElement('span');f.className='float';f.innerHTML=html;f.style.cssText=`left:${x}px;top:${y}px;color:${color}`;pane.append(f);
@@ -642,6 +669,7 @@ function spotHit(e){
   else{
     Spot.el=Math.min(LIMIT,Spot.el+2);paintTimer();
     floatAt(pane,px,py,'−2 s','var(--bad)',40);
+    Spot.misses.push({x:px/W,y:py/H});$$('#v-spot .pane').forEach(pn=>{const xm=document.createElement('span');xm.className='xm';xm.textContent='×';xm.style.left=(px/W*100)+'%';xm.style.top=(py/H*100)+'%';pn.append(xm)});
     pane.classList.remove('shake');void pane.offsetWidth;pane.classList.add('shake');S.wrong();
     $('#hint').textContent='Not there — 2 seconds off the clock.';
     if(Spot.left()<=0)Spot.end(false);
