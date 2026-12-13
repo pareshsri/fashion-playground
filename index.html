@@ -83,7 +83,7 @@ body.ingame .top{display:none}
 .cp.dk{background:var(--ink);color:#fff}
 button.cp:hover{box-shadow:var(--sh2)}
 .gname{font-size:13px;font-weight:700;letter-spacing:-.01em;padding-left:4px}
-.center{position:absolute;inset:78px 24px 80px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
+.center{position:absolute;inset:84px 24px 92px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
 .chipline{height:34px;padding:0 15px;border-radius:999px;background:rgba(255,255,255,.85);box-shadow:inset 0 0 0 1px var(--line);font-size:13px;font-weight:700;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
 .dots{display:inline-flex;gap:5px}.dots i{width:9px;height:9px;border-radius:50%;background:var(--warm2);transition:background .3s,transform .4s var(--pop)}.dots i.on{background:var(--ok);transform:scale(1.12)}
 
@@ -261,8 +261,9 @@ button.cp:hover{box-shadow:var(--sh2)}
 .curtain.x{transition:none}
 @container (max-height:200px){.curtain .cc>span:not(.kn){display:none}}
 .tcard .panel img{object-position:50% 22%}
+#tnC.short{gap:12px}#tnC.short .tcard{flex-direction:row;align-items:center;gap:18px}#tnC.short .panel{flex:none}#tnC.short figcaption{flex:1;min-width:0;padding-top:0!important}#tnC.short .ph{top:0!important}#tnC.short .tnh{font-size:26px}#tnC.short .tnhead{gap:8px}#tnC.short figcaption{padding-top:10px;gap:3px}
 #tnC.scroll{justify-content:flex-start;overflow-y:auto;padding-bottom:16px}
-@media(min-width:641px){#tnC .insight{position:absolute;margin:0}}
+
 @media(max-width:640px){.bc{bottom:12px}.bc .cp{height:42px;padding:0 18px}
   .tnh{font-size:24px}.tcard .panel{border-radius:14px}.tcard figcaption{padding-top:12px;gap:4px}.tr1{flex-direction:column;gap:4px;align-items:flex-start}.tr1 .era{font-size:20px}
   .tcard figcaption p{font-size:12.5px}.tcard figcaption small{font-size:10px}.tcard .ph{top:12px}#spTop .tnsub{display:none}#tnC .insight.hide{display:none}}
@@ -359,6 +360,15 @@ button.cp:hover{box-shadow:var(--sh2)}
 .lg em{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ok)}
 .lg.no em{color:var(--bad)}
 @media(max-width:640px){.lg{height:26px;font-size:11px;padding-right:9px}.lg em{display:none}.ring .rn{width:18px;height:18px;font-size:10px;right:-7px;top:-7px}}
+/* create & explore — round 4 */
+
+.bc{display:flex;gap:10px;align-items:center}
+.cp.chg{padding-left:6px}
+.cp.chg .thumb{width:36px;height:36px;border-radius:50%;overflow:hidden;flex:none;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--line2)}
+.cp.chg .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.deck.spin .dcard.on{animation:spin .6s var(--pop)}
+@keyframes spin{0%{filter:blur(6px)}100%{filter:none}}
+@media(max-width:640px){#v-stories .center{bottom:70px}.cp.chg{padding:0 4px}.cp.chg .thumb{width:32px;height:32px}}
 </style>
 </head>
 <body>
@@ -532,7 +542,7 @@ $('#exitBtn').onclick=()=>{
   let ref='';try{ref=document.referrer&&new URL(document.referrer).origin!==location.origin?document.referrer:''}catch(e){}
   if(ref)location.href=ref;else toast('This preview runs on its own — there is no main platform to return to','x');
 };
-addEventListener('resize',()=>{if(CUR==='spot')sizePanes();if(CUR==='then')sizeTN();if(CUR==='stories'&&STPHASE==='start')layDeck()});
+addEventListener('resize',()=>{if(CUR==='spot')sizePanes();if(CUR==='then')sizeTN();if(CUR==='stories'){if(STPHASE==='start')layDeck();else fitStories()}});
 const tl=name=>`<div class="corner tl"><button class="cb" data-back aria-label="Back to all games">${ic('back')}</button><button class="cb snd" aria-label="Sound" aria-pressed="${P.sound}">${ic(P.sound?'on':'off')}</button>${name?`<span class="gname">${esc(name)}</span>`:''}</div>`;
 const RENDER={};
 
@@ -727,23 +737,32 @@ function tnRender(){
 }
 function sizeTN(){
   const c=$('#tnC');if(!c)return;const ph=phone(),ins=$('#insight'),row=$('.tnrow');
-  c.classList.remove('scroll');ins.style.position='';
-  const W=c.clientWidth,gap=ph?12:Math.min(40,Math.max(16,W*.03)),wMin=ph?(W-gap)/2:Math.min(240,(W-gap)/2);
+  c.classList.remove('scroll');
+  const short=c.clientHeight<560;c.classList.toggle('short',short&&!ph);
+  const W=c.clientWidth,gap=ph?12:Math.min(40,Math.max(16,W*.03)),wMin=ph?(W-gap)/2:Math.min(short?200:240,(W-gap)/2),G=ph||short?10:16,ar=short?.6:.72;
+  if(short&&!ph){
+    const colW=Math.min((W-gap)/2,560);row.style.gap=gap+'px';ins.style.width=(2*colW+gap)+'px';
+    $$('#tnC figcaption p').forEach(p=>p.style.minHeight='');
+    const insH=ins.offsetHeight,H=Math.max(150,c.clientHeight-$('#tnTop').offsetHeight-(insH?insH+G:0)-G-8);
+    let ih=H,iw=Math.min(ih*.8,colW*.48);ih=Math.min(ih,iw*1.25);
+    $$('#tnC .tcard').forEach(f=>f.style.width=colW+'px');
+    $$('#tnC .panel').forEach(p=>{p.style.width=iw+'px';p.style.height=ih+'px'});
+    if(c.scrollHeight>c.clientHeight+1)c.classList.add('scroll');
+    return;
+  }
   let w=Math.min((W-gap)/2,440),h,avail,lo;
   for(let k=0;k<8;k++){
     $$('#tnC .tcard').forEach(f=>f.style.width=w+'px');row.style.gap=gap+'px';ins.style.width=(2*w+gap)+'px';
     $$('#tnC figcaption p').forEach(p=>p.style.minHeight='');const pm=Math.max(...$$('#tnC figcaption p').map(p=>p.offsetHeight));$$('#tnC figcaption p').forEach(p=>p.style.minHeight=pm+'px');
     const capH=Math.max(...$$('#tnC figcaption').map(f=>f.offsetHeight));
-    const insH=ph?ins.offsetHeight:Math.max(ins.offsetHeight,56);
-    const used=$('#tnTop').offsetHeight+capH+(ph?insH+12*2:2*(insH+16)+16)+8;
-    avail=c.clientHeight-used;lo=w*.72;h=Math.max(lo,Math.min(w*1.25,avail));
+    const insH=ins.offsetHeight;
+    const used=$('#tnTop').offsetHeight+capH+(insH?insH+G:0)+G+8;
+    avail=c.clientHeight-used;lo=w*ar;h=Math.max(lo,Math.min(w*1.25,avail));
     if(avail>=lo||w<=wMin)break;
-    w=Math.max(wMin,Math.min(w*.9,avail/.72));
+    w=Math.max(wMin,Math.min(w*.9,avail/ar));
   }
   $$('#tnC .panel').forEach(p=>{p.style.width=w+'px';p.style.height=h+'px'});
   if(avail<lo-1)c.classList.add('scroll');
-  if(!ph&&!c.classList.contains('scroll')){ins.style.left=((c.clientWidth-ins.offsetWidth)/2)+'px';ins.style.top=(row.offsetTop+row.offsetHeight+16)+'px'}
-  else{ins.style.position='static';ins.style.left=ins.style.top=''}
 }
 function tnOpened(){
   TV.open=true;const c=$('#curtain');if(c)c.classList.add('open');
@@ -850,18 +869,18 @@ function renderStories(){
   if(STPHASE==='results'&&ST.cards&&ST.cards[0].start===ST.start){
     $('#v-stories').innerHTML=`${tl('')}
       <div class="corner tr"><span class="cp">Step 2<span class="mut">/ 2</span></span></div>
-      <div class="corner bl"><button class="cp" id="chg"><span class="srcmini">${img(c.id)}<span class="hidephone"><span>Change</span><b>image</b></span></span></button></div>
-      <div class="corner bc"><button class="cp dk" id="regen">${ic('redo')} Deal new stories</button></div>
+      <div class="corner bc"><button class="cp chg" id="chg" aria-label="Change image"><span class="thumb">${img(c.id)}</span><span class="hidephone">Change image</span></button><button class="cp dk" id="regen">${ic('redo')} Deal new stories</button></div>
+
       <div class="corner br"><button class="cp" id="shuf">${ic('shuffle')}<span class="hidephone">Shuffle</span></button></div>
-      <div class="center gtop ${phone()||innerHeight<820?'scroll':''}" id="stC">${stHead(`<span class="chipline"><span class="srcdot">${img(c.id)}</span>From ${esc(c.s)}</span><span class="chipline mutc">Tap ♡ on your favourite</span>`)}<div class="stories" id="stories">${ST.cards.map(cardHTML).join('')}</div></div>`;
-    bindOut();return;
+      <div class="center gtop ${phone()?'scroll':''}" id="stC">${stHead(`<span class="chipline"><span class="srcdot">${img(c.id)}</span>From ${esc(c.s)}</span><span class="chipline mutc">Tap ♡ on your favourite</span>`)}<div class="stories" id="stories">${ST.cards.map(cardHTML).join('')}</div></div>`;
+    fitStories();bindOut();return;
   }
   STPHASE='start';
   if(!DECK)DECK=STARTS.concat(LIB.filter(c=>IMG[c.id]&&c.kind!=='pattern'&&!STARTS.includes(c.id)).map(c=>c.id));if(!DECK.includes(ST.start))DECK.unshift(ST.start);
   $('#v-stories').innerHTML=`${tl('')}
     <div class="corner tr"><span class="cp">Step 1<span class="mut">/ 2</span></span></div>
-    <div class="corner bl"><button class="cp" id="surprise">${ic('spark')}<span class="hidephone">Surprise me</span></button></div>
-    <div class="corner bc"><button class="cp dk" id="gen">Deal 3 stories ${ic('arrow')}</button></div>
+    <div class="corner bc"><button class="cp" id="surprise">${ic('spark')}<span class="hidephone">Surprise me</span></button><button class="cp dk" id="gen">Deal 3 stories ${ic('arrow')}</button></div>
+
     <div class="corner br"><span class="cp hidephone" style="color:var(--ink2);font-weight:600">${DECK.length} images · nothing AI-made</span></div>
     <div class="center gtop" id="stC">${stHead(`<span class="chipline">Pick one image to start</span>`)}
       <div class="deck" id="deck" role="listbox" aria-label="Choose a starting image">
@@ -873,10 +892,17 @@ function renderStories(){
     </div>`;
   layDeck();bindStart();
 }
-function deckCap(id){const c=byId(id);return `<div class="tcap"><span class="era">${esc(c.decade)}</span><div class="tx"><span class="ey">${esc(c.s)}${c.country?' · '+esc(c.country):''}</span><p>${esc(c.t)}</p></div></div><small>${esc(c.by)} · ${esc(c.lic)} · <a href="${esc(c.page)}" target="_blank" rel="noopener">Source</a></small>`}
+function fitStories(){
+  const c=$('#stC');if(!c)return;c.classList.remove('scroll');$$('.story .refs').forEach(r=>r.style.height='');
+  const over=c.scrollHeight-c.clientHeight;if(over<=0)return;
+  const r0=$('.story .refs').offsetHeight,nh=r0-over-4;
+  if(nh>=130)$$('.story .refs').forEach(r=>r.style.height=nh+'px');else c.classList.add('scroll');
+}
+function deckCap(id){const c=byId(id);return `<div class="tr1"><b class="era">${esc(c.decade)}</b><span class="ey">${esc(c.s)}${c.country?' · '+esc(c.country):''}</span></div><p>${esc(c.t)}</p><small>${esc(c.by)} · ${esc(c.lic)} · <a href="${esc(c.page)}" target="_blank" rel="noopener">Source</a></small>`}
 function layDeck(){
   const d=$('#deck'),c=$('#stC');if(!d||!c)return;
-  const capH=phone()?96:84,H=c.clientHeight-$('#stTop').offsetHeight-capH-30;
+  $('#dcap').innerHTML=deckCap(ST.start);const cw0=$('.dcapw');cw0.style.width=Math.min(420,c.clientWidth-20)+'px';
+  const capH=$('.dcapw').offsetHeight,H=c.clientHeight-$('#stTop').offsetHeight-capH-30;
   let h=Math.max(180,Math.min(H,540)),w=h*.78;if(w>c.clientWidth*.62){w=c.clientWidth*.62;h=w/.78}
   d.style.height=h+'px';d.style.width=c.clientWidth+'px';
   const n=DECK.length,sel=DECK.indexOf(ST.start),step=w*(phone()?.42:.5);
@@ -896,7 +922,7 @@ function bindStart(){
   d.addEventListener('pointerdown',e=>{sx=e.clientX});
   d.addEventListener('pointerup',e=>{if(sx==null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>50){e.preventDefault();stepDeck(dx<0?1:-1);d._sw=1;setTimeout(()=>d._sw=0,50)}});
   d.addEventListener('click',e=>{if(d._sw){e.stopPropagation();e.preventDefault()}},true);
-  $('#surprise').onclick=()=>{S.shuffle();const c=pick(LIB.filter(c=>IMG[c.id]&&!DECK.includes(c.id)&&c.kind!=='pattern'));if(!c)return;DECK.splice(DECK.indexOf(ST.start)+1,0,c.id);ST.start=c.id;store.set('stStart',c.id);renderStories();toast('New card: '+c.s,'spark')};
+  $('#surprise').onclick=()=>{S.shuffle();const others=DECK.filter(x=>x!==ST.start),id=pick(others);const d=$('#deck');d.classList.add('spin');setTimeout(()=>d.classList.remove('spin'),600);setStart(id);toast('Surprise: '+byId(id).s,'spark')};
   $('#gen').onclick=e=>{const b=e.currentTarget;b.disabled=true;b.innerHTML='Dealing…';S.generate();
     setTimeout(()=>{compose();STPHASE='results';
       const go2=()=>{renderStories();say('Three stories: '+ST.cards.map(s=>dirOf(s.key).title).join(', '))};
