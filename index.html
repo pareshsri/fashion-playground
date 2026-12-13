@@ -133,10 +133,10 @@ button.cp:hover{box-shadow:var(--sh2)}
 .curtain{position:absolute;inset:0;z-index:4;background:var(--warm);display:grid;place-items:center;text-align:center;cursor:pointer;transition:clip-path .9s var(--ease);clip-path:inset(0 0 0 0);touch-action:pan-y}
 .curtain.open{clip-path:inset(0 0 0 100%);pointer-events:none}
 .curtain .blur{position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(28px) saturate(.6);opacity:.35;transform:scale(1.2)}
-.curtain .cc{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px}
-.curtain .cc b{font-size:20px;letter-spacing:-.02em}
+.curtain{container-type:size}.curtain .cc{position:relative;display:flex;flex-direction:column;align-items:center;gap:min(10px,3cqh);padding:12px}
+.curtain .cc b{font-size:clamp(14px,8cqw,20px);letter-spacing:-.02em;line-height:1.15;text-align:center}
 .curtain .cc span{color:var(--ink2);font-size:13px}
-.curtain .kn{width:54px;height:54px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;animation:nudge 2.4s var(--ease) infinite}
+.curtain .kn{width:clamp(36px,18cqw,54px);height:clamp(36px,18cqw,54px);border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;animation:nudge 2.4s var(--ease) infinite}
 @keyframes nudge{50%{transform:translateX(7px)}}
 .compare{position:relative;border-radius:18px;overflow:hidden;background:var(--warm);box-shadow:var(--sh2);touch-action:none;cursor:ew-resize;user-select:none}
 .compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
@@ -246,9 +246,9 @@ button.cp:hover{box-shadow:var(--sh2)}
 .tcard .panel::after{display:none}
 .tcard .tag{position:absolute;left:12px;top:12px;z-index:2;height:24px;padding:0 10px;border-radius:999px;background:rgba(255,255,255,.94);font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center}
 .tcard figcaption{position:relative;padding:18px 0 0;display:flex;flex-direction:column;gap:6px;text-align:left}
-.tr1{display:flex;align-items:baseline;gap:10px;transition:opacity .5s var(--ease)}
+.tr1{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px;row-gap:4px;transition:opacity .5s var(--ease)}
 .tr1 .era{font-size:24px;font-weight:800;letter-spacing:-.04em;line-height:1}
-.tcard .ey{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+.tcard .ey{white-space:nowrap;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
 .tcard figcaption p{margin:0;font-size:15px;line-height:1.4;font-weight:500;color:var(--ink2);transition:opacity .5s var(--ease)}
 .tcard figcaption small{font-size:11.5px;color:var(--ink3);line-height:1.4;transition:opacity .5s var(--ease)}
 .tcard figcaption small a{color:var(--ink3)}
@@ -259,6 +259,9 @@ button.cp:hover{box-shadow:var(--sh2)}
 .tcard.shut .ph{opacity:1}
 @keyframes shim{to{background-position:-200% 0}}
 .curtain.x{transition:none}
+@container (max-height:200px){.curtain .cc>span:not(.kn){display:none}}
+.tcard .panel img{object-position:50% 22%}
+#tnC.scroll{justify-content:flex-start;overflow-y:auto;padding-bottom:16px}
 @media(min-width:641px){#tnC .insight{position:absolute;margin:0}}
 @media(max-width:640px){.bc{bottom:12px}.bc .cp{height:42px;padding:0 18px}
   .tnh{font-size:24px}.tcard .panel{border-radius:14px}.tcard figcaption{padding-top:12px;gap:4px}.tr1{flex-direction:column;gap:4px;align-items:flex-start}.tr1 .era{font-size:20px}
@@ -696,19 +699,23 @@ function tnRender(){
 }
 function sizeTN(){
   const c=$('#tnC');if(!c)return;const ph=phone(),ins=$('#insight'),row=$('.tnrow');
-  const W=c.clientWidth,gap=ph?12:40;
-  for(let k=0;k<2;k++){
-    const capH=Math.max(...$$('#tnC figcaption').map(f=>f.offsetHeight));
-    const insH=ins.offsetHeight||(ph?0:64);
-    const used=$('#tnTop').offsetHeight+capH+(ph?insH+12*2:2*(insH+16)+16)+8;
-    let h=Math.min(Math.max(160,c.clientHeight-used),560),w=h*.8;
-    if(2*w+gap>W){w=(W-gap)/2;h=w/.8}
-    $$('#tnC .panel').forEach(p=>{p.style.width=w+'px';p.style.height=h+'px'});
-    $$('#tnC .tcard').forEach(f=>f.style.width=w+'px');
+  c.classList.remove('scroll');ins.style.position='';
+  const W=c.clientWidth,gap=ph?12:Math.min(40,Math.max(16,W*.03)),wMin=ph?(W-gap)/2:Math.min(240,(W-gap)/2);
+  let w=Math.min((W-gap)/2,440),h,avail,lo;
+  for(let k=0;k<8;k++){
+    $$('#tnC .tcard').forEach(f=>f.style.width=w+'px');row.style.gap=gap+'px';ins.style.width=(2*w+gap)+'px';
     $$('#tnC figcaption p').forEach(p=>p.style.minHeight='');const pm=Math.max(...$$('#tnC figcaption p').map(p=>p.offsetHeight));$$('#tnC figcaption p').forEach(p=>p.style.minHeight=pm+'px');
-    row.style.gap=gap+'px';ins.style.width=(2*w+gap)+'px';
+    const capH=Math.max(...$$('#tnC figcaption').map(f=>f.offsetHeight));
+    const insH=ph?ins.offsetHeight:Math.max(ins.offsetHeight,56);
+    const used=$('#tnTop').offsetHeight+capH+(ph?insH+12*2:2*(insH+16)+16)+8;
+    avail=c.clientHeight-used;lo=w*.72;h=Math.max(lo,Math.min(w*1.25,avail));
+    if(avail>=lo||w<=wMin)break;
+    w=Math.max(wMin,Math.min(w*.9,avail/.72));
   }
-  if(!ph){ins.style.left=((c.clientWidth-ins.offsetWidth)/2)+'px';ins.style.top=(row.offsetTop+row.offsetHeight+16)+'px'}else{ins.style.left=ins.style.top=''}
+  $$('#tnC .panel').forEach(p=>{p.style.width=w+'px';p.style.height=h+'px'});
+  if(avail<lo-1)c.classList.add('scroll');
+  if(!ph&&!c.classList.contains('scroll')){ins.style.left=((c.clientWidth-ins.offsetWidth)/2)+'px';ins.style.top=(row.offsetTop+row.offsetHeight+16)+'px'}
+  else{ins.style.position='static';ins.style.left=ins.style.top=''}
 }
 function tnOpened(){
   TV.open=true;const c=$('#curtain');if(c)c.classList.add('open');
