@@ -1,0 +1,113 @@
+[
+ {
+  "key": "minimal",
+  "title": "Minimal Future",
+  "tags": [
+   "minimal",
+   "tailoring",
+   "deconstruction",
+   "avant-garde"
+  ],
+  "palette": "mono",
+  "desc": "Strip the look back to line and proportion. Fewer colours, cleaner edges, nothing decorative left over."
+ },
+ {
+  "key": "rebel",
+  "title": "Vintage Rebellion",
+  "tags": [
+   "punk",
+   "subculture",
+   "rock",
+   "vintage",
+   "gothic"
+  ],
+  "palette": "indigo",
+  "desc": "Rough it up. Borrow the attitude of subculture dressing — dark, layered and a little undone."
+ },
+ {
+  "key": "sport",
+  "title": "Sporty Experiment",
+  "tags": [
+   "sport",
+   "streetwear",
+   "slogan"
+  ],
+  "palette": "acid",
+  "desc": "Push the look toward the track. Functional pieces, louder colour and an easy, street-built fit."
+ },
+ {
+  "key": "romance",
+  "title": "Soft Romance",
+  "tags": [
+   "romantic",
+   "floral",
+   "victorian"
+  ],
+  "palette": "sorbet",
+  "desc": "Soften everything. Flowers, fluid fabric and a lighter, more tender palette."
+ },
+ {
+  "key": "craft",
+  "title": "Craft Heritage",
+  "tags": [
+   "traditional",
+   "craft",
+   "batik",
+   "kimono",
+   "wax print",
+   "tartan",
+   "ceremonial",
+   "knit",
+   "arts and crafts",
+   "damask"
+  ],
+  "palette": "saffron",
+  "desc": "Root the look in making. Pattern and technique handed down, worn as something new."
+ },
+ {
+  "key": "glam",
+  "title": "After Dark Glamour",
+  "tags": [
+   "glamour",
+   "luxury",
+   "art deco"
+  ],
+  "palette": "cherry",
+  "desc": "Take it out after dark. Shine, volume and a deliberate sense of occasion."
+ },
+ {
+  "key": "graphic",
+  "title": "Graphic Pop",
+  "tags": [
+   "graphic",
+   "mod",
+   "colour",
+   "illustration"
+  ],
+  "palette": "harbour",
+  "desc": "Turn the look into a graphic. Hard edges, flat colour and pattern you can read from across a room."
+ },
+ {
+  "key": "more",
+  "title": "More Is More",
+  "tags": [
+   "maximalist",
+   "eclectic",
+   "camp",
+   "western"
+  ],
+  "palette": "rust",
+  "desc": "Keep adding until it sings. Clash prints, stack colour and ignore the rule of three."
+ },
+ {
+  "key": "resort",
+  "title": "Resort Ease",
+  "tags": [
+   "resort",
+   "print",
+   "colour"
+  ],
+  "palette": "sage",
+  "desc": "Send the look on holiday. Loose shapes, sun-warmed colour and nothing too precious."
+ }
+]

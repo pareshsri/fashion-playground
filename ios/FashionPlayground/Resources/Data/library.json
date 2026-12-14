@@ -1,0 +1,1599 @@
+[
+ {
+  "id": "a0",
+  "kind": "street",
+  "country": "UK",
+  "decade": "2010s",
+  "aes": [
+   "minimal",
+   "tailoring"
+  ],
+  "title": "Black tailoring, London Fashion Week",
+  "short": "London tailoring",
+  "by": "TellusFashion",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Street_Style_at_London_Fashion_Week_03.jpg"
+ },
+ {
+  "id": "a1",
+  "kind": "street",
+  "country": "UK",
+  "decade": "2010s",
+  "aes": [
+   "minimal",
+   "avant-garde"
+  ],
+  "title": "Draped black layers, London Fashion Week",
+  "short": "London drape",
+  "by": "TellusFashion",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Street_Style_at_London_Fashion_Week_02.jpg"
+ },
+ {
+  "id": "a2",
+  "kind": "street",
+  "country": "UK",
+  "decade": "2010s",
+  "aes": [
+   "maximalist",
+   "western"
+  ],
+  "title": "Bandana-print shirt and wide-brim hat, London",
+  "short": "Bandana print",
+  "by": "TellusFashion",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Street_Style_at_London_Fashion_Week_01.jpg"
+ },
+ {
+  "id": "a3",
+  "kind": "street",
+  "country": "UK",
+  "decade": "2010s",
+  "aes": [
+   "romantic",
+   "vintage"
+  ],
+  "title": "Tricorn hat and navy dress, London",
+  "short": "Tricorn",
+  "by": "TellusFashion",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Street_Style_at_London_Fashion_Week_07.jpg"
+ },
+ {
+  "id": "a5",
+  "kind": "street",
+  "country": "UK",
+  "decade": "2010s",
+  "aes": [
+   "minimal"
+  ],
+  "title": "Black jacket and shorts, London",
+  "short": "London black",
+  "by": "TellusFashion",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Street_Style_at_London_Fashion_Week_04.jpg"
+ },
+ {
+  "id": "a8",
+  "kind": "street",
+  "country": "France",
+  "decade": "2010s",
+  "aes": [
+   "maximalist",
+   "colour"
+  ],
+  "title": "Yellow suit, Paris Fashion Week",
+  "short": "Yellow suit",
+  "by": "KCOMUNICATION",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Blogger_Alan_Cari%C3%B1o_attending_Par%C3%ADs_Fashion_Week..jpg"
+ },
+ {
+  "id": "a9",
+  "kind": "street",
+  "country": "UK",
+  "decade": "2010s",
+  "aes": [
+   "streetwear",
+   "eclectic"
+  ],
+  "title": "Striped trousers, London Fashion Week Men’s",
+  "short": "Striped trousers",
+  "by": "Philafrenzy",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:London_Fashion_Week_Men%27s_Strand_January_2017_05.jpg"
+ },
+ {
+  "id": "a10",
+  "kind": "street",
+  "country": "USA",
+  "decade": "2010s",
+  "aes": [
+   "colour",
+   "streetwear"
+  ],
+  "title": "Red trousers, New York Fashion Week",
+  "short": "Red trousers",
+  "by": "Peter T from Brooklyn, NY, USA",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NY_Fashion_Week_2015_(21235335770).jpg"
+ },
+ {
+  "id": "a11",
+  "kind": "street",
+  "country": "USA",
+  "decade": "2010s",
+  "aes": [
+   "maximalist",
+   "luxury"
+  ],
+  "title": "Embellished shift dress, New York",
+  "short": "New York sparkle",
+  "by": "Peter T from Brooklyn, NY, USA",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NY_Fashion_Week_2015_(21412569462).jpg"
+ },
+ {
+  "id": "a12",
+  "kind": "street",
+  "country": "USA",
+  "decade": "2010s",
+  "aes": [
+   "minimal"
+  ],
+  "title": "Column dresses, New York Fashion Week",
+  "short": "Column dress",
+  "by": "Peter T from Brooklyn, NY, USA",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:New_York_Fashion_Week_September_2016_(28969473384).jpg"
+ },
+ {
+  "id": "a13",
+  "kind": "street",
+  "country": "USA",
+  "decade": "2010s",
+  "aes": [
+   "maximalist",
+   "print"
+  ],
+  "title": "Printed layers, New York Fashion Week 2018",
+  "short": "Print layers",
+  "by": "Peter T from Brooklyn, NY, USA",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:New_York_Fashion_Week_September_2018_(44510314602).jpg"
+ },
+ {
+  "id": "a14",
+  "kind": "street",
+  "country": "Japan",
+  "decade": "2000s",
+  "aes": [
+   "gothic",
+   "subculture"
+  ],
+  "title": "Gothic Lolita, Harajuku",
+  "short": "Gothic Lolita",
+  "by": "Kyle Hasegawa",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Harajuku_fashion_2009.jpg"
+ },
+ {
+  "id": "a15",
+  "kind": "street",
+  "country": "Japan",
+  "decade": "2000s",
+  "aes": [
+   "gothic",
+   "punk"
+  ],
+  "title": "Red and black, Harajuku",
+  "short": "Harajuku red",
+  "by": "su.bo",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Harajuku_fashion_2008.jpg"
+ },
+ {
+  "id": "a17",
+  "kind": "street",
+  "country": "Japan",
+  "decade": "2010s",
+  "aes": [
+   "subculture",
+   "streetwear"
+  ],
+  "title": "Weekend crowd, Harajuku 2010",
+  "short": "Harajuku",
+  "by": "AKX_",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Harajuku_fashion_2010.jpg"
+ },
+ {
+  "id": "a18",
+  "kind": "street",
+  "country": "Japan",
+  "decade": "2000s",
+  "aes": [
+   "punk",
+   "subculture"
+  ],
+  "title": "Visual kei friends, Harajuku 2005",
+  "short": "Visual kei",
+  "by": "Carter McKendry",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Harajuku_fashion_2005.jpg"
+ },
+ {
+  "id": "a21",
+  "kind": "street",
+  "country": "Japan",
+  "decade": "2010s",
+  "aes": [
+   "streetwear",
+   "colour"
+  ],
+  "title": "Green hair and clear umbrella, Harajuku",
+  "short": "Clear umbrella",
+  "by": "Dick Thomas Johnson from Tokyo, Japan",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Harajuku_Fashion_Street_Snap_(2018-01-08_18.18.47_by_Dick_Thomas_Johnson).jpg"
+ },
+ {
+  "id": "a23",
+  "kind": "street",
+  "country": "Japan",
+  "decade": "2010s",
+  "aes": [
+   "punk",
+   "streetwear"
+  ],
+  "title": "Punk print jacket, Harajuku",
+  "short": "Punk jacket",
+  "by": "Dick Thomas Johnson from Tokyo, Japan",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Harajuku_Fashion_Street_Snap_(2018-01-08_18.38.48_by_Dick_Thomas_Johnson).jpg"
+ },
+ {
+  "id": "a24",
+  "kind": "runway",
+  "country": "USA",
+  "decade": "2010s",
+  "aes": [
+   "luxury",
+   "glamour"
+  ],
+  "title": "Metallic gown, Miami Fashion Week",
+  "short": "Metallic gown",
+  "by": "James C Santiago",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Andres_Sarda_Miami_Fashion_Week_Runway_Show.jpg"
+ },
+ {
+  "id": "a25",
+  "kind": "runway",
+  "country": "USA",
+  "decade": "2010s",
+  "aes": [
+   "print",
+   "resort"
+  ],
+  "title": "Printed maxi dress, Miami Swim Week",
+  "short": "Resort print",
+  "by": "Miami Fashion Photographer James Santiago",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maaji_Swimwear_Mercedes_Benz_Fashion_Week_Swim.jpg"
+ },
+ {
+  "id": "a28",
+  "kind": "runway",
+  "country": "USA",
+  "decade": "2010s",
+  "aes": [
+   "resort",
+   "luxury"
+  ],
+  "title": "Hats on the runway, Miami Fashion Week",
+  "short": "Runway hats",
+  "by": "Miami Fashion Photographer James Santiago",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Claudia_Bertolero_Miami_Fashion_Week.jpg"
+ },
+ {
+  "id": "a30",
+  "kind": "runway",
+  "country": "Netherlands",
+  "decade": "2010s",
+  "aes": [
+   "minimal"
+  ],
+  "title": "The catwalk, Amsterdam Fashion Week 2010",
+  "short": "Amsterdam catwalk",
+  "by": "Michiel",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Catwalk_fashion_week_westergas_2010.jpg"
+ },
+ {
+  "id": "a32",
+  "kind": "runway",
+  "country": "Poland",
+  "decade": "2020s",
+  "aes": [
+   "luxury",
+   "glamour"
+  ],
+  "title": "Finale, Sosnowiec Fashion Bridge 2025",
+  "short": "Sosnowiec",
+  "by": "Rafał Siciński",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sosnowiecki_Fashion_Bridge_-_2025.jpg"
+ },
+ {
+  "id": "a34",
+  "kind": "runway",
+  "country": "",
+  "decade": "2010s",
+  "aes": [
+   "minimal",
+   "colour"
+  ],
+  "title": "Yellow shift dress on the runway",
+  "short": "Yellow shift",
+  "by": "Ahmad Ardity",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Runway_show_pexels.jpg"
+ },
+ {
+  "id": "a35",
+  "kind": "runway",
+  "country": "UK",
+  "decade": "2010s",
+  "aes": [
+   "streetwear",
+   "slogan"
+  ],
+  "title": "Slogan tee, Roberta Einer, London",
+  "short": "Slogan tee",
+  "by": "Himiller",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:London_Fashion_Week_-_Roberta_Einer%27s_catwalk.jpg"
+ },
+ {
+  "id": "a37",
+  "kind": "runway",
+  "country": "Poland",
+  "decade": "2020s",
+  "aes": [
+   "glamour",
+   "maximalist"
+  ],
+  "title": "Red feathered gown, Sosnowiec 2025",
+  "short": "Red feathers",
+  "by": "Rafał Siciński",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sosnowiecki_Fashion_Bridge_-_23.05.2025.jpg"
+ },
+ {
+  "id": "a40",
+  "kind": "archive",
+  "country": "USA",
+  "decade": "1920s",
+  "aes": [
+   "glamour",
+   "luxury"
+  ],
+  "title": "Karyl Norman, “The Creole Fashion Plate”",
+  "short": "Creole Fashion Plate",
+  "by": "James Hargis Connelly",
+  "license": "Public domain",
+  "licenseURL": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Karyl_Norman,_%22The_Creole_Fashion_Plate%22_(cropped).jpg"
+ },
+ {
+  "id": "a42",
+  "kind": "archive",
+  "country": "France",
+  "decade": "1910s",
+  "aes": [
+   "avant-garde",
+   "illustration"
+  ],
+  "title": "Costumes Parisiens, 1914",
+  "short": "Costumes Parisiens",
+  "by": "Free Public Domain Illustrations by rawpixel",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Costumes_Parisiens_(1914)_fashion_illustration_in_high_resolution_by_George_Barbier._Original_from_The_Rijksmuseum._Digitally_enhanced_by_rawpixel._-_50805012053.jpg"
+ },
+ {
+  "id": "a43",
+  "kind": "archive",
+  "country": "France",
+  "decade": "1920s",
+  "aes": [
+   "print",
+   "colour"
+  ],
+  "title": "Women’s fashions around the world, Paris",
+  "short": "World fashions",
+  "by": "Unknown author",
+  "license": "Public domain",
+  "licenseURL": "",
+  "page": "https://commons.wikimedia.org/wiki/File:From_a_collection_of_women%27s_fashions_around_the_world_published_in_Paris_in_196.jpg"
+ },
+ {
+  "id": "a44",
+  "kind": "archive",
+  "country": "France",
+  "decade": "1920s",
+  "aes": [
+   "art deco",
+   "luxury"
+  ],
+  "title": "Robe by Worth, Gazette du Bon Ton, 1922",
+  "short": "Bon Ton",
+  "by": "Free Public Domain Illustrations by rawpixel",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amalfi._Robe,_de_Worth_from_Gazette_du_Bon_Ton_No._7,_Pl._54_(1922)_fashion_illustration_in_high_resolution_by_George_Barbier._Original_from_The_Rijksmuseum._Digitally_enhanced_by_rawpixel.jpg"
+ },
+ {
+  "id": "a45",
+  "kind": "archive",
+  "country": "France",
+  "decade": "1920s",
+  "aes": [
+   "art deco",
+   "glamour"
+  ],
+  "title": "Evening dress, Art-Goût-Beauté, 1923",
+  "short": "Art-Goût-Beauté",
+  "by": "Rijksmuseum",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Art-Go%C3%BBt-Beaut%C3%A9,_Suppl%C3%A9ment_Th%C3%A9atral,_1923_(ca.)_Robe_du_soir.,_RP-P-2009-4014.jpg"
+ },
+ {
+  "id": "a47",
+  "kind": "archive",
+  "country": "France",
+  "decade": "1820s",
+  "aes": [
+   "tailoring",
+   "menswear"
+  ],
+  "title": "Menswear, Journal des Dames et des Modes",
+  "short": "Journal des Dames",
+  "by": "Rijksmuseum",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Journal_des_Dames_et_des_Modes_mannenmode_Journal_des_Dames_et_des_Modes,_Costumes_Parisiens,_15_novembre_1827,_(2551)_Redingote_%C3%A0_collet_(..),_RP-P-2009-2528.jpg"
+ },
+ {
+  "id": "a48",
+  "kind": "archive",
+  "country": "France",
+  "decade": "1810s",
+  "aes": [
+   "romantic"
+  ],
+  "title": "Womenswear, Journal des Dames et des Modes",
+  "short": "Regency",
+  "by": "Rijksmuseum",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Journal_des_Dames_et_des_Modes_vrouwenmode_Journal_des_Dames_et_des_Modes,_Costume_Parisien,_5_ao%C3%BBt_1820_(1918),_RP-P-2009-1440.jpg"
+ },
+ {
+  "id": "a53",
+  "kind": "archive",
+  "country": "France",
+  "decade": "1820s",
+  "aes": [
+   "romantic",
+   "maximalist"
+  ],
+  "title": "Costumes Parisiens, 1828",
+  "short": "1828",
+  "by": "Rijksmuseum",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Journal_des_Dames_et_des_Modes_1828,_Costumes_Parisiens_(2618),_BI-1938-0115B-30.jpg"
+ },
+ {
+  "id": "a54",
+  "kind": "archive",
+  "country": "New Zealand",
+  "decade": "1970s",
+  "aes": [
+   "tailoring",
+   "glamour"
+  ],
+  "title": "Rhys Jones and Judith Baragwanath, 1970s",
+  "short": "1970s Auckland",
+  "by": "Max Thomson",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rhys_Jones_and_Judith_Baragwanath_1970s_1.jpg"
+ },
+ {
+  "id": "a55",
+  "kind": "archive",
+  "country": "New Zealand",
+  "decade": "1970s",
+  "aes": [
+   "rock",
+   "colour"
+  ],
+  "title": "Motorcycle portrait, 1970s",
+  "short": "Motorcycle",
+  "by": "Max Thomson",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rhys_Jones_and_Judith_Baragwanath_1970s_2.jpg"
+ },
+ {
+  "id": "a56",
+  "kind": "archive",
+  "country": "Finland",
+  "decade": "1970s",
+  "aes": [
+   "tailoring"
+  ],
+  "title": "Fashion for occasions, 1976",
+  "short": "Helsinki 1976",
+  "by": "Seppo Konstig",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fashion_for_occasions_from_1976_(JOKAOM14AiD_MUO16-1).tif"
+ },
+ {
+  "id": "a59",
+  "kind": "archive",
+  "country": "Finland",
+  "decade": "1970s",
+  "aes": [
+   "romantic"
+  ],
+  "title": "Fashion for occasions, 1976 (2)",
+  "short": "Occasionwear",
+  "by": "Seppo Konstig",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fashion_for_occasions_from_1976_(JOKAOM14AiD_MUO16-3).tif"
+ },
+ {
+  "id": "a62",
+  "kind": "silhouette",
+  "country": "Netherlands",
+  "decade": "1960s",
+  "aes": [
+   "graphic",
+   "maximalist"
+  ],
+  "title": "Op-art sleeveless mini dress",
+  "short": "Op-art mini",
+  "by": "Tibolux",
+  "license": "CC BY-SA 3.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Oranjezwartewitte_mouwloze_mini-jurk,_objectnr_88038.JPG"
+ },
+ {
+  "id": "a64",
+  "kind": "silhouette",
+  "country": "Netherlands",
+  "decade": "1960s",
+  "aes": [
+   "minimal",
+   "mod"
+  ],
+  "title": "Grey wool mini dress",
+  "short": "Grey mini",
+  "by": "Mary Quant (Blackheath 1934)",
+  "license": "CC BY-SA 3.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mini-jurk_van_grijze_wol,_objectnr_75879(1).JPG"
+ },
+ {
+  "id": "a66",
+  "kind": "archive",
+  "country": "Netherlands",
+  "decade": "1960s",
+  "aes": [
+   "mod",
+   "graphic"
+  ],
+  "title": "Mary Quant show, Utrecht, 1969",
+  "short": "Mary Quant",
+  "by": "Jack de Nijs for Anefo",
+  "license": "CC BY-SA 3.0 nl",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Diabolo_minidress_at_Mary_Quant_fashion_show,_Utrecht,_24_March_1969_crop.jpg"
+ },
+ {
+  "id": "a67",
+  "kind": "silhouette",
+  "country": "USA",
+  "decade": "1960s",
+  "aes": [
+   "maximalist",
+   "romantic"
+  ],
+  "title": "Paper mini-dress with floral sleeves",
+  "short": "Paper dress",
+  "by": "Unknown author",
+  "license": "No known restrictions",
+  "licenseURL": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Woman%27s_Paper_Mini-Dress_-_DPLA_-_908038c2c77f385e09116edad296a00e_(page_5).jpg"
+ },
+ {
+  "id": "a70",
+  "kind": "accessory",
+  "country": "Belgium",
+  "decade": "",
+  "aes": [
+   "luxury",
+   "minimal"
+  ],
+  "title": "Silver handbag, MoMu Antwerp",
+  "short": "Silver bag",
+  "by": "Unknown author",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Handbag_(ST510)_-_Costume_Accessory-Handbag_-_MoMu_Antwerp.jpg"
+ },
+ {
+  "id": "a71",
+  "kind": "accessory",
+  "country": "Belgium",
+  "decade": "",
+  "aes": [
+   "minimal"
+  ],
+  "title": "White frame bag, MoMu Antwerp",
+  "short": "Frame bag",
+  "by": "Unknown author",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Handbag_(ST511)_-_Costume_Accessory-Handbag_-_MoMu_Antwerp.jpg"
+ },
+ {
+  "id": "a72",
+  "kind": "accessory",
+  "country": "Belgium",
+  "decade": "",
+  "aes": [
+   "craft"
+  ],
+  "title": "Crochet pouch with tassels, MoMu Antwerp",
+  "short": "Crochet pouch",
+  "by": "Unknown author",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Handbag_(ST539)_-_Costume_Accessory-Handbag_-_MoMu_Antwerp.jpg"
+ },
+ {
+  "id": "a74",
+  "kind": "accessory",
+  "country": "France",
+  "decade": "1930s",
+  "aes": [
+   "illustration",
+   "art deco"
+  ],
+  "title": "Fashion accessories, 1931",
+  "short": "Accessories 1931",
+  "by": "Rijksmuseum",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Fashion_accessories_1931.png"
+ },
+ {
+  "id": "a76",
+  "kind": "accessory",
+  "country": "USA",
+  "decade": "1900s",
+  "aes": [
+   "luxury"
+  ],
+  "title": "Gold mesh handbag, Marcus & Co.",
+  "short": "Mesh bag",
+  "by": "Marcus & Co.",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Marcus_%26_Co._-_Handbag_-_2009.458_-_Cleveland_Museum_of_Art.jpg"
+ },
+ {
+  "id": "a82",
+  "kind": "accessory",
+  "country": "UK",
+  "decade": "1940s",
+  "aes": [
+   "vintage"
+  ],
+  "title": "Trying on a hat, Bourne & Hollingsworth",
+  "short": "Hat counter",
+  "by": "Ministry of Information Photo Division Photographer",
+  "license": "Public domain",
+  "licenseURL": "",
+  "page": "https://commons.wikimedia.org/wiki/File:A_customer_tries_on_a_new_hat_in_the_millinery_department_of_Bourne_and_Hollingsworth_on_London%27s_Oxford_Street_in_1942._D6596.jpg"
+ },
+ {
+  "id": "a87",
+  "kind": "accessory",
+  "country": "UK",
+  "decade": "1950s",
+  "aes": [
+   "luxury",
+   "glamour"
+  ],
+  "title": "1950s shoes by Rayne and Delman",
+  "short": "Rayne shoes",
+  "by": "Laika ac from UK",
+  "license": "CC BY-SA 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1954-56_shoes_by_Rayne_and_Delman_in_the_Fashion_History_Museum,_London.jpg"
+ },
+ {
+  "id": "a89",
+  "kind": "accessory",
+  "country": "UK",
+  "decade": "1760s",
+  "aes": [
+   "craft",
+   "romantic"
+  ],
+  "title": "Bristolware ceramic shoes, 1768",
+  "short": "Ceramic shoes",
+  "by": "Daderot",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:English_ceramic_shoes,_Bristolware,_1768_-_Bata_Shoe_Museum_-_DSC00280.JPG"
+ },
+ {
+  "id": "a91",
+  "kind": "accessory",
+  "country": "USA",
+  "decade": "1900s",
+  "aes": [
+   "sport"
+  ],
+  "title": "Gym shoes, around 1905",
+  "short": "Gym shoes",
+  "by": "FA2010",
+  "license": "Public domain",
+  "licenseURL": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Gym_shoes_c1905_Womens_Museum.jpg"
+ },
+ {
+  "id": "a94",
+  "kind": "pattern",
+  "country": "Indonesia",
+  "decade": "2010s",
+  "aes": [
+   "graphic",
+   "maximalist",
+   "colour"
+  ],
+  "title": "Fun Bamboos textile, Anni Teriani",
+  "short": "Bamboo print",
+  "by": "Aniinna",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anni_Teriani_textile_pattern_Fun_Banboos_Award_A%27_Design_winner_in_2019,_MILAN,_ITALY.jpg"
+ },
+ {
+  "id": "a98",
+  "kind": "pattern",
+  "country": "",
+  "decade": "",
+  "aes": [
+   "damask",
+   "luxury"
+  ],
+  "title": "Patterned fabric, Victoria and Albert Museum",
+  "short": "Damask",
+  "by": "Robert-brook",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Patterned_fabric,_Victoria_and_Albert_Museum.jpg"
+ },
+ {
+  "id": "a99",
+  "kind": "pattern",
+  "country": "Pakistan",
+  "decade": "",
+  "aes": [
+   "traditional"
+  ],
+  "title": "Traditional Pakistani pattern",
+  "short": "Pakistani pattern",
+  "by": "Игорь Улитин",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Traditional_Pakistani_pattern_on_fabric.jpg"
+ },
+ {
+  "id": "a101",
+  "kind": "texture",
+  "country": "",
+  "decade": "",
+  "aes": [
+   "minimal",
+   "colour"
+  ],
+  "title": "Orange cotton",
+  "short": "Orange cotton",
+  "by": "Titus Tscharntke",
+  "license": "Public domain",
+  "licenseURL": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Orange_fabric_textile_cloth_texture.jpg"
+ },
+ {
+  "id": "a104",
+  "kind": "pattern",
+  "country": "Indonesia",
+  "decade": "",
+  "aes": [
+   "ceremonial",
+   "craft"
+  ],
+  "title": "Kain geringsing, Bali",
+  "short": "Geringsing",
+  "by": "Unknown author",
+  "license": "Public domain",
+  "licenseURL": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Kain_geringsing_wayang_(ceremonial_cloth_with_mythical_figures)_LACMA_M.90.22_(2_of_2).jpg"
+ },
+ {
+  "id": "a109",
+  "kind": "pattern",
+  "country": "Indonesia",
+  "decade": "",
+  "aes": [
+   "craft",
+   "colour"
+  ],
+  "title": "Geringsing weaving",
+  "short": "Bali weave",
+  "by": "Chris Hazzard",
+  "license": "CC BY-SA 3.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Geringsing_endek_weaving_106_cm_wide.JPG"
+ },
+ {
+  "id": "a110",
+  "kind": "pattern",
+  "country": "Indonesia",
+  "decade": "",
+  "aes": [
+   "batik",
+   "graphic"
+  ],
+  "title": "Batik — garuda",
+  "short": "Garuda batik",
+  "by": "Alteaven",
+  "license": "CC BY-SA 3.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Batik_pattern_-_garuda.jpg"
+ },
+ {
+  "id": "a111",
+  "kind": "pattern",
+  "country": "Indonesia",
+  "decade": "",
+  "aes": [
+   "batik",
+   "romantic"
+  ],
+  "title": "Batik — bangau",
+  "short": "Bangau batik",
+  "by": "Alteaven",
+  "license": "CC BY-SA 3.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Batik_pattern_-_bangau.jpg"
+ },
+ {
+  "id": "a112",
+  "kind": "pattern",
+  "country": "Indonesia",
+  "decade": "",
+  "aes": [
+   "batik",
+   "graphic"
+  ],
+  "title": "Batik — kawung",
+  "short": "Kawung batik",
+  "by": "Alteaven",
+  "license": "CC BY-SA 3.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Batik_pattern_-_kawung.jpg"
+ },
+ {
+  "id": "a113",
+  "kind": "pattern",
+  "country": "Indonesia",
+  "decade": "",
+  "aes": [
+   "batik",
+   "maximalist",
+   "floral"
+  ],
+  "title": "Batik — buketan",
+  "short": "Buketan batik",
+  "by": "Alteaven",
+  "license": "CC BY-SA 3.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Batik_pattern_-_buketan.jpg"
+ },
+ {
+  "id": "a114",
+  "kind": "pattern",
+  "country": "Indonesia",
+  "decade": "",
+  "aes": [
+   "batik",
+   "minimal"
+  ],
+  "title": "Batik — qilin",
+  "short": "Qilin batik",
+  "by": "Alteaven",
+  "license": "CC BY-SA 3.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Batik_pattern_-_qilin.jpg"
+ },
+ {
+  "id": "a115",
+  "kind": "pattern",
+  "country": "Indonesia",
+  "decade": "",
+  "aes": [
+   "batik",
+   "maximalist",
+   "floral"
+  ],
+  "title": "Batik — sakura",
+  "short": "Sakura batik",
+  "by": "Alteaven",
+  "license": "CC BY-SA 3.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Batik_pattern_-_sakura.jpg"
+ },
+ {
+  "id": "a116",
+  "kind": "pattern",
+  "country": "",
+  "decade": "",
+  "aes": [
+   "floral",
+   "romantic"
+  ],
+  "title": "Floral printed cotton, The Met",
+  "short": "Floral cotton",
+  "by": "Unknown author",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Floral_printed_cotton_MET_67376.jpg"
+ },
+ {
+  "id": "a117",
+  "kind": "pattern",
+  "country": "",
+  "decade": "",
+  "aes": [
+   "floral"
+  ],
+  "title": "Floral printed cotton, The Met (2)",
+  "short": "Calico",
+  "by": "Unknown author",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Floral_printed_cotton_MET_DP267718.jpg"
+ },
+ {
+  "id": "a119",
+  "kind": "pattern",
+  "country": "UK",
+  "decade": "1880s",
+  "aes": [
+   "floral",
+   "arts and crafts"
+  ],
+  "title": "William Morris, Eyebright, 1883",
+  "short": "Morris Eyebright",
+  "by": "William Morris",
+  "license": "Public domain",
+  "licenseURL": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Morris_Eyebright_printed_textile_1883.jpg"
+ },
+ {
+  "id": "a120",
+  "kind": "pattern",
+  "country": "UK",
+  "decade": "1880s",
+  "aes": [
+   "floral",
+   "arts and crafts",
+   "maximalist"
+  ],
+  "title": "William Morris, Medway, 1885",
+  "short": "Morris Medway",
+  "by": "William Morris",
+  "license": "Public domain",
+  "licenseURL": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Morris_Medway_printed_textile_1885.jpg"
+ },
+ {
+  "id": "a121",
+  "kind": "silhouette",
+  "country": "USA",
+  "decade": "1860s",
+  "aes": [
+   "romantic",
+   "victorian"
+  ],
+  "title": "Brown floral cotton dress, 1860s",
+  "short": "1860s dress",
+  "by": "Unknown author",
+  "license": "Public domain",
+  "licenseURL": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Brown_cotton_floral_print_dress_-_DPLA_-_0eba19e6764ca547154dd8a0e602e72e_(page_2).jpg"
+ },
+ {
+  "id": "a125",
+  "kind": "silhouette",
+  "country": "Japan",
+  "decade": "",
+  "aes": [
+   "kimono",
+   "colour"
+  ],
+  "title": "Kimono, Khalili Collection K043",
+  "short": "Kimono K043",
+  "by": "Unknown author",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_of_Kimono_K043.jpg"
+ },
+ {
+  "id": "a126",
+  "kind": "silhouette",
+  "country": "Japan",
+  "decade": "",
+  "aes": [
+   "kimono",
+   "floral",
+   "maximalist"
+  ],
+  "title": "Kimono with roses, Khalili Collection",
+  "short": "Rose kimono",
+  "by": "Unknown author",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_of_Kimono_K034.jpg"
+ },
+ {
+  "id": "a127",
+  "kind": "silhouette",
+  "country": "Japan",
+  "decade": "",
+  "aes": [
+   "kimono",
+   "graphic"
+  ],
+  "title": "Kimono with dots, Khalili Collection",
+  "short": "Dot kimono",
+  "by": "Unknown author",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_of_Kimono_K047.jpg"
+ },
+ {
+  "id": "a128",
+  "kind": "silhouette",
+  "country": "Japan",
+  "decade": "",
+  "aes": [
+   "kimono",
+   "graphic"
+  ],
+  "title": "Kimono with arrow stripes, Khalili Collection",
+  "short": "Yagasuri",
+  "by": "Unknown author",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_of_Kimono_K065.jpg"
+ },
+ {
+  "id": "a130",
+  "kind": "silhouette",
+  "country": "Japan",
+  "decade": "",
+  "aes": [
+   "kimono",
+   "floral",
+   "maximalist"
+  ],
+  "title": "Red kimono with blossoms, Khalili Collection",
+  "short": "Blossom kimono",
+  "by": "Unknown author",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_of_Kimono_KX147.jpg"
+ },
+ {
+  "id": "a131",
+  "kind": "silhouette",
+  "country": "Japan",
+  "decade": "",
+  "aes": [
+   "kimono",
+   "graphic",
+   "colour"
+  ],
+  "title": "Striped kimono with dots, Khalili Collection",
+  "short": "Stripe kimono",
+  "by": "Unknown author",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_of_Kimono_K039.jpg"
+ },
+ {
+  "id": "a132",
+  "kind": "pattern",
+  "country": "Ghana",
+  "decade": "2000s",
+  "aes": [
+   "wax print",
+   "graphic"
+  ],
+  "title": "Ghana–USA wax print cloth",
+  "short": "Wax print",
+  "by": "Tommy Miles",
+  "license": "CC BY-SA 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mills,_Obama,_GHANA-USA_wax_print_GTP_cloth.jpg"
+ },
+ {
+  "id": "a135",
+  "kind": "pattern",
+  "country": "West Africa",
+  "decade": "2010s",
+  "aes": [
+   "wax print",
+   "maximalist",
+   "colour"
+  ],
+  "title": "Wax prints in a West African shop",
+  "short": "Wax print shop",
+  "by": "Alexander Sarlay",
+  "license": "CC BY-SA 3.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Waxprints_in_a_West_African_Shop.jpg"
+ },
+ {
+  "id": "a143",
+  "kind": "couture",
+  "country": "France",
+  "decade": "2000s",
+  "aes": [
+   "minimal",
+   "luxury"
+  ],
+  "title": "Chanel by Karl Lagerfeld, 2009",
+  "short": "Chanel 2009",
+  "by": "RISD Museum staff photographer",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:2009_Chanel_by_Karl_Lagerfeld_little_black_evening_dress,_pleated_silk_with_beading_03.jpg"
+ },
+ {
+  "id": "a145",
+  "kind": "couture",
+  "country": "Italy",
+  "decade": "1910s",
+  "aes": [
+   "romantic",
+   "luxury"
+  ],
+  "title": "Delphos dress, Mariano Fortuny",
+  "short": "Fortuny Delphos",
+  "by": "Tim Evanson from Cleveland Heights, Ohio, USA",
+  "license": "CC BY-SA 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Delphos_dress_-_Mariano_Fortuny_(38691635635).jpg"
+ },
+ {
+  "id": "a146",
+  "kind": "couture",
+  "country": "Italy",
+  "decade": "2010s",
+  "aes": [
+   "maximalist",
+   "camp",
+   "luxury"
+  ],
+  "title": "Gucci and Louis Vuitton, “Camp” at The Met",
+  "short": "Camp",
+  "by": "Rhododendrites",
+  "license": "Public domain",
+  "licenseURL": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Camp_-_Notes_on_Fashion_at_the_Met_-_Gucci_and_Louis_Vuitton_(73828).jpg"
+ },
+ {
+  "id": "a148",
+  "kind": "couture",
+  "country": "Netherlands",
+  "decade": "1950s",
+  "aes": [
+   "tailoring",
+   "luxury"
+  ],
+  "title": "Two-piece suit, 1950s",
+  "short": "1950s suit",
+  "by": "Hélène Haasbroek (Den Helder 1918)",
+  "license": "CC BY-SA 3.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tweedelige_japon_of_mantelpak_van_grijs-blauw-zwart_gem%C3%AAleerde_stof,_getailleerde_jas_met_brede_kraag_(1)_en_een_kuitlange_plooirok_(2)_%E2%80%9CH%C3%A9l%C3%A8ne_Couture%E2%80%9D,_objectnr_61947-1-2(3).JPG"
+ },
+ {
+  "id": "a149",
+  "kind": "couture",
+  "country": "USA",
+  "decade": "1990s",
+  "aes": [
+   "eclectic",
+   "colour"
+  ],
+  "title": "Fashion in the Nineties, FIT Museum",
+  "short": "FIT Nineties",
+  "by": "DutchTreat",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:FIT-Museum-2022-Fashion-in-the-Nineties_0001.jpg"
+ },
+ {
+  "id": "a152",
+  "kind": "couture",
+  "country": "Japan",
+  "decade": "2000s",
+  "aes": [
+   "deconstruction",
+   "avant-garde",
+   "streetwear"
+  ],
+  "title": "Junya Watanabe for Comme des Garçons, 2002",
+  "short": "Junya Watanabe",
+  "by": "RISD Museum staff photographer",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:2002_Junya_Watanabe_for_Comme_des_Gar%C3%A7ons_jacket,_blue_denim_jeans_patchwork_01.jpg"
+ },
+ {
+  "id": "a156",
+  "kind": "archive",
+  "country": "USA",
+  "decade": "1960s",
+  "aes": [
+   "mod",
+   "graphic"
+  ],
+  "title": "Sweater knit dress, 1967",
+  "short": "Knit dress",
+  "by": "Durene Association of America, New York",
+  "license": "Public domain",
+  "licenseURL": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sweater_knit_dress_1967.jpg"
+ },
+ {
+  "id": "a158",
+  "kind": "silhouette",
+  "country": "",
+  "decade": "",
+  "aes": [
+   "graphic",
+   "streetwear"
+  ],
+  "title": "“WIN” patterned sweater",
+  "short": "WIN sweater",
+  "by": "Unknown author",
+  "license": "Public domain",
+  "licenseURL": "",
+  "page": "https://commons.wikimedia.org/wiki/File:%22WIN%22_patterned_sweater.JPG"
+ },
+ {
+  "id": "a159",
+  "kind": "texture",
+  "country": "Ireland",
+  "decade": "",
+  "aes": [
+   "craft",
+   "knit"
+  ],
+  "title": "Aran cardigan",
+  "short": "Aran knit",
+  "by": "Lisa Dusseault from USA",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aran_cardigan.jpg"
+ },
+ {
+  "id": "b0",
+  "kind": "street",
+  "country": "India",
+  "decade": "2010s",
+  "aes": [
+   "traditional",
+   "colour"
+  ],
+  "title": "Silk sari in blue and red",
+  "short": "Silk sari",
+  "by": "Abhinaba Basu",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Woman_wearing_sari_(39788385540).jpg"
+ },
+ {
+  "id": "b2",
+  "kind": "street",
+  "country": "India",
+  "decade": "2010s",
+  "aes": [
+   "glamour",
+   "traditional"
+  ],
+  "title": "Sari with a cut-out blouse",
+  "short": "Sari",
+  "by": "Abhinaba Basu from Redmond, United States",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Woman_wearing_sari_(31000048043).jpg"
+ },
+ {
+  "id": "b3",
+  "kind": "street",
+  "country": "Bangladesh",
+  "decade": "2010s",
+  "aes": [
+   "romantic",
+   "colour"
+  ],
+  "title": "Green sari at the shoreline",
+  "short": "Shoreline sari",
+  "by": "SazzadHossain",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:St._Martin_Island_0003.jpg"
+ },
+ {
+  "id": "b8",
+  "kind": "runway",
+  "country": "Nigeria",
+  "decade": "2010s",
+  "aes": [
+   "colour",
+   "print"
+  ],
+  "title": "Ituen Basi, Lagos Fashion & Design Week 2014",
+  "short": "Ituen Basi",
+  "by": "NdaniTV",
+  "license": "CC BY 3.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:GTBank_Lagos_Fashion_%26_Design_Week_2014_-_Ituen_Basi.png"
+ },
+ {
+  "id": "b10",
+  "kind": "runway",
+  "country": "Nigeria",
+  "decade": "2010s",
+  "aes": [
+   "print",
+   "maximalist"
+  ],
+  "title": "On the runway, Lagos Fashion & Design Week",
+  "short": "Lagos runway",
+  "by": "Chidi \"Lex Ash\" Ashimole",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:LFDW3_-135.jpg"
+ },
+ {
+  "id": "b12",
+  "kind": "runway",
+  "country": "Nigeria",
+  "decade": "2010s",
+  "aes": [
+   "luxury",
+   "glamour"
+  ],
+  "title": "Green satin gown, Taibo Bacar, Lagos",
+  "short": "Lagos satin",
+  "by": "Garlandinitiative",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Walking_for_Taibo_Bacar_at_GTB_Fashion_Week_Lagos.jpg"
+ },
+ {
+  "id": "b24",
+  "kind": "couture",
+  "country": "France",
+  "decade": "1990s",
+  "aes": [
+   "luxury",
+   "maximalist",
+   "print"
+  ],
+  "title": "Hermès coats in Kermit Oliver print, 1990s",
+  "short": "Hermès 1990s",
+  "by": "Tim Evanson",
+  "license": "CC BY-SA 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1990s_Hermes_coats,_Duster_in_Kermit_Olivier_print_and_1992_Moscou_jacket_by_Michel_Duch%C3%AAne_for_Hermes.jpg"
+ },
+ {
+  "id": "b25",
+  "kind": "accessory",
+  "country": "USA",
+  "decade": "2010s",
+  "aes": [
+   "streetwear"
+  ],
+  "title": "Checkerboard socks and slip-ons",
+  "short": "Checkerboard",
+  "by": "Downtowngal",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vans_sneakers_and_socks.jpg"
+ },
+ {
+  "id": "b26",
+  "kind": "accessory",
+  "country": "",
+  "decade": "2020s",
+  "aes": [
+   "streetwear",
+   "minimal"
+  ],
+  "title": "Knit runner sneaker, 2023",
+  "short": "Knit runner",
+  "by": "Jacek Halicki",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_Adidas_Yeezy_350_V2_EF2905_(1).jpg"
+ },
+ {
+  "id": "b28",
+  "kind": "accessory",
+  "country": "",
+  "decade": "2010s",
+  "aes": [
+   "streetwear",
+   "colour",
+   "sport"
+  ],
+  "title": "Street dance sneakers",
+  "short": "Dance sneakers",
+  "by": "Викидим",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Street_dance_sneakers_(Fuego).jpg"
+ },
+ {
+  "id": "b30",
+  "kind": "accessory",
+  "country": "UK",
+  "decade": "2010s",
+  "aes": [
+   "minimal",
+   "luxury"
+  ],
+  "title": "Burgundy leather sneakers",
+  "short": "Burgundy sneakers",
+  "by": "Robert Sheie from Minneapolis, USA",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Haxby_Collective_(24185585463).jpg"
+ },
+ {
+  "id": "b33",
+  "kind": "pattern",
+  "country": "Scotland",
+  "decade": "",
+  "aes": [
+   "tartan",
+   "traditional"
+  ],
+  "title": "Irving of Bonshaw tartan",
+  "short": "Tartan",
+  "by": "Clan Chief Rupert C Irving",
+  "license": "CC BY-SA 2.5",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Irving_of_Bonshaw_Tartan_-_no._2609_in_the_Tartan_Registry.jpg"
+ },
+ {
+  "id": "b35",
+  "kind": "pattern",
+  "country": "Scotland",
+  "decade": "",
+  "aes": [
+   "tartan",
+   "traditional"
+  ],
+  "title": "Eliott tartan",
+  "short": "Eliott tartan",
+  "by": "Unknown author",
+  "license": "OGL v1.0",
+  "licenseURL": "http://NationalArchives.gov.uk/doc/open-government-licence/version/1/",
+  "page": "https://commons.wikimedia.org/wiki/File:Tartan_Eliott.jpg"
+ },
+ {
+  "id": "b34",
+  "kind": "street",
+  "country": "Scotland",
+  "decade": "2010s",
+  "aes": [
+   "traditional",
+   "tartan"
+  ],
+  "title": "Piper in full tartan",
+  "short": "Piper",
+  "by": "Greenmind at English Wikipedia",
+  "license": "Public domain",
+  "licenseURL": "",
+  "page": "https://commons.wikimedia.org/wiki/File:QueensBandsPiper.jpg"
+ },
+ {
+  "id": "b39",
+  "kind": "accessory",
+  "country": "",
+  "decade": "2010s",
+  "aes": [
+   "minimal",
+   "luxury"
+  ],
+  "title": "Sunglasses in warm light",
+  "short": "Sunglasses",
+  "by": "www.Pixel.la Free Stock Photos",
+  "license": "CC0",
+  "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Fashion-sunglasses-summer-eyewear_(24326655305).jpg"
+ },
+ {
+  "id": "b40",
+  "kind": "street",
+  "country": "Philippines",
+  "decade": "2010s",
+  "aes": [
+   "colour"
+  ],
+  "title": "Tinted sunglasses, Manila",
+  "short": "Manila",
+  "by": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Malate,_Manila,_Sunglasses,_Philippines.jpg"
+ }
+]

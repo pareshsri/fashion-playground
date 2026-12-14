@@ -1,0 +1,258 @@
+[
+ {
+  "theme": "The tailored jacket",
+  "then": {
+   "id": "a47",
+   "when": "1820s",
+   "where": "Paris",
+   "line": "A plate from the Journal des Dames et des Modes: a fitted frock coat over a waistcoat, worn with a top hat and cane."
+  },
+  "now": {
+   "id": "a0",
+   "when": "2010s",
+   "where": "London",
+   "line": "Street style at London Fashion Week: a black jacket and slim trousers, with the formality taken out."
+  },
+  "insight": "A jacket cut close to the body is still the backbone of a smart look — what changes is how formally it is worn."
+ },
+ {
+  "theme": "The column dress",
+  "then": {
+   "id": "a145",
+   "when": "1910s",
+   "where": "Venice",
+   "line": "Mariano Fortuny’s Delphos: finely pleated silk that falls in a straight column from the shoulders."
+  },
+  "now": {
+   "id": "a12",
+   "when": "2010s",
+   "where": "New York",
+   "line": "Three long, straight dresses in teal, black and denim, seen during New York Fashion Week."
+  },
+  "insight": "A long, narrow line that skims the body instead of shaping it keeps coming back as an easy kind of elegance."
+ },
+ {
+  "theme": "The simple shift",
+  "then": {
+   "id": "a64",
+   "when": "1960s",
+   "where": "London",
+   "line": "A grey wool mini dress by Mary Quant — short, plain and cut straight."
+  },
+  "now": {
+   "id": "a34",
+   "when": "2010s",
+   "where": "Runway",
+   "line": "A yellow shift dress on the runway, with the same straight, uncomplicated shape."
+  },
+  "insight": "When the shape is this simple, colour and fabric do all the talking."
+ },
+ {
+  "theme": "The athletic shoe",
+  "then": {
+   "id": "a91",
+   "when": "c. 1905",
+   "where": "USA",
+   "line": "Canvas high-top gym shoes from around 1905, made for exercise."
+  },
+  "now": {
+   "id": "b26",
+   "when": "2023",
+   "where": "Everyday",
+   "line": "A knit runner: a light, sock-like upper on a cushioned sole, worn far beyond the gym."
+  },
+  "insight": "Shoes designed for sport keep moving into everyday wear."
+ },
+ {
+  "theme": "The statement hat",
+  "then": {
+   "id": "a82",
+   "when": "1940s",
+   "where": "London",
+   "line": "A customer tries on a hat at the Bourne & Hollingsworth department store."
+  },
+  "now": {
+   "id": "a28",
+   "when": "2010s",
+   "where": "Miami",
+   "line": "Wide-brim hats on the runway at Miami Fashion Week."
+  },
+  "insight": "A hat is the finishing piece that can change the whole look."
+ },
+ {
+  "theme": "Victorian echoes",
+  "then": {
+   "id": "a121",
+   "when": "1860s",
+   "where": "USA",
+   "line": "A brown floral cotton dress with a high neck, long sleeves and a full skirt."
+  },
+  "now": {
+   "id": "a14",
+   "when": "2000s",
+   "where": "Tokyo",
+   "line": "Gothic Lolita street style in Harajuku, Tokyo."
+  },
+  "insight": "Gothic Lolita openly borrows from Victorian dress — high collars, full skirts and a buttoned-up silhouette."
+ },
+ {
+  "theme": "Graphic black & white",
+  "then": {
+   "id": "a62",
+   "when": "1960s",
+   "where": "Op art",
+   "line": "A sleeveless op-art mini dress in black, white and orange."
+  },
+  "now": {
+   "id": "b25",
+   "when": "2010s",
+   "where": "USA",
+   "line": "Checkerboard socks and slip-on shoes."
+  },
+  "insight": "Hard-edged black-and-white pattern can be the whole point of the piece."
+ },
+ {
+  "theme": "Evening drama",
+  "then": {
+   "id": "a40",
+   "when": "1920s",
+   "where": "USA",
+   "line": "A portrait of the stage performer Karyl Norman, billed as “The Creole Fashion Plate”."
+  },
+  "now": {
+   "id": "a37",
+   "when": "2025",
+   "where": "Sosnowiec",
+   "line": "A red feathered gown on the runway in Sosnowiec, Poland."
+  },
+  "insight": "Evening dressing as performance: texture and volume made to be seen from across the room."
+ },
+ {
+  "theme": "Metal you can wear",
+  "then": {
+   "id": "a76",
+   "when": "1900s",
+   "where": "New York",
+   "line": "A gold mesh handbag by the jewellers Marcus & Co."
+  },
+  "now": {
+   "id": "a24",
+   "when": "2010s",
+   "where": "Miami",
+   "line": "A metallic gown on the runway at Miami Fashion Week."
+  },
+  "insight": "Metal turned into something soft enough to carry or wear."
+ },
+ {
+  "theme": "All-over pattern",
+  "then": {
+   "id": "a119",
+   "when": "1883",
+   "where": "England",
+   "line": "William Morris’s Eyebright: a small flower pattern repeated across the whole surface."
+  },
+  "now": {
+   "id": "a25",
+   "when": "2010s",
+   "where": "Miami",
+   "line": "A printed maxi dress at Miami Swim Week."
+  },
+  "insight": "A repeating print that covers everything turns fabric into the main event."
+ },
+ {
+  "theme": "The good shoe",
+  "then": {
+   "id": "a87",
+   "when": "1950s",
+   "where": "London",
+   "line": "Heels and mules from the 1950s by Rayne and Delman."
+  },
+  "now": {
+   "id": "b30",
+   "when": "2010s",
+   "where": "Everyday",
+   "line": "Burgundy leather sneakers."
+  },
+  "insight": "The care once kept for formal shoes — fine leather, rich colour — now goes into sneakers too."
+ },
+ {
+  "theme": "The short hemline",
+  "then": {
+   "id": "a66",
+   "when": "1960s",
+   "where": "Utrecht",
+   "line": "A Mary Quant show in 1969: a short black dress with a white collar and buttons, worn with dark tights."
+  },
+  "now": {
+   "id": "a5",
+   "when": "2010s",
+   "where": "London",
+   "line": "A black jacket over shorts, seen at London Fashion Week."
+  },
+  "insight": "Showing the leg was a statement in the 1960s — now a short black hemline is simply street style."
+ },
+ {
+  "theme": "The wide-brim hat",
+  "then": {
+   "id": "a44",
+   "when": "1920s",
+   "where": "Paris",
+   "line": "Gazette du Bon Ton, 1922: a loose robe by Worth, worn with a wide-brimmed hat."
+  },
+  "now": {
+   "id": "a2",
+   "when": "2010s",
+   "where": "London",
+   "line": "A bandana-print shirt and a wide-brim hat at London Fashion Week."
+  },
+  "insight": "A wide brim frames the face — once part of a dressed-up day look, now a street-style signature."
+ },
+ {
+  "theme": "The colour suit",
+  "then": {
+   "id": "a54",
+   "when": "1970s",
+   "where": "Auckland",
+   "line": "Rhys Jones in a brown three-piece suit, beside Judith Baragwanath in cream."
+  },
+  "now": {
+   "id": "a8",
+   "when": "2010s",
+   "where": "Paris",
+   "line": "A bright yellow suit with a patterned tie, Paris Fashion Week."
+  },
+  "insight": "A matching suit in a strong colour — earthy brown then, bright yellow now — makes the tailoring the statement."
+ },
+ {
+  "theme": "The statement shoe",
+  "then": {
+   "id": "a89",
+   "when": "1760s",
+   "where": "Bristol",
+   "line": "Ceramic shoes made in 1768 — ornaments, painted blue and white with a buckle."
+  },
+  "now": {
+   "id": "b28",
+   "when": "2010s",
+   "where": "Everyday",
+   "line": "Street dance sneakers with bright turquoise soles and laces."
+  },
+  "insight": "Shoes have long been about more than walking — painted decoration then, graphic colour and soles now."
+ },
+ {
+  "theme": "The occasion gown",
+  "then": {
+   "id": "a59",
+   "when": "1970s",
+   "where": "Finland",
+   "line": "Fashion for occasions, 1976: a long magenta dress beside a dark suit and a white gown."
+  },
+  "now": {
+   "id": "a37",
+   "when": "2020s",
+   "where": "Sosnowiec",
+   "line": "A red feathered gown on the runway at Fashion Bridge, 2025."
+  },
+  "insight": "A full-length gown in a strong colour is still how people dress for a big night — what changes is the volume."
+ }
+]

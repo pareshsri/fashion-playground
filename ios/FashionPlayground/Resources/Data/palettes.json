@@ -1,0 +1,122 @@
+[
+ {
+  "id": "rust",
+  "name": "Rust & Lilac",
+  "mood": "warm earth against cool bloom",
+  "colors": [
+   "#8C3B1F",
+   "#C8693A",
+   "#E9C9A6",
+   "#B9A3C9",
+   "#4E3B5C"
+  ]
+ },
+ {
+  "id": "harbour",
+  "name": "Harbour",
+  "mood": "navy, sail and signal",
+  "colors": [
+   "#14213D",
+   "#2F4B7C",
+   "#E5E1D8",
+   "#C9A227",
+   "#B23A2E"
+  ]
+ },
+ {
+  "id": "moss",
+  "name": "Moss & Bone",
+  "mood": "quiet, organic, undyed",
+  "colors": [
+   "#3E4A2C",
+   "#77805A",
+   "#BDB59A",
+   "#E8E2D2",
+   "#2B2622"
+  ]
+ },
+ {
+  "id": "acid",
+  "name": "Acid Club",
+  "mood": "nightlife, synthetic, loud",
+  "colors": [
+   "#C6F432",
+   "#FF3EA5",
+   "#2D2DE0",
+   "#111111",
+   "#F2F2F2"
+  ]
+ },
+ {
+  "id": "sorbet",
+  "name": "Sorbet",
+  "mood": "soft pastel, resort",
+  "colors": [
+   "#F6C6C7",
+   "#FBE3B8",
+   "#CDE7D8",
+   "#BFD7F2",
+   "#E4D3F2"
+  ]
+ },
+ {
+  "id": "saffron",
+  "name": "Saffron Market",
+  "mood": "spice, silk, heat",
+  "colors": [
+   "#E89F1B",
+   "#C2410C",
+   "#7A1E48",
+   "#0F5257",
+   "#F3E3C3"
+  ]
+ },
+ {
+  "id": "mono",
+  "name": "Monochrome",
+  "mood": "graphite to chalk",
+  "colors": [
+   "#111111",
+   "#3D3D3D",
+   "#6E6E6E",
+   "#BDBDBD",
+   "#F2F2F2"
+  ]
+ },
+ {
+  "id": "indigo",
+  "name": "Indigo Dye",
+  "mood": "workwear, denim, shibori",
+  "colors": [
+   "#1B2A49",
+   "#2E4A7D",
+   "#6D8AB8",
+   "#D6DEEA",
+   "#F7F3EA"
+  ]
+ },
+ {
+  "id": "cherry",
+  "name": "Cherry Lacquer",
+  "mood": "glossy red, black, gold",
+  "colors": [
+   "#7A0B12",
+   "#C1121F",
+   "#111111",
+   "#C9A44C",
+   "#F4EDE4"
+  ]
+ },
+ {
+  "id": "sage",
+  "name": "Sage & Terracotta",
+  "mood": "Mediterranean, sun-faded",
+  "colors": [
+   "#9CAF88",
+   "#D9CBB3",
+   "#C06C4B",
+   "#7D4E3B",
+   "#F1EBE1"
+  ]
+ }
+]

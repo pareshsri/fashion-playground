@@ -1,0 +1,410 @@
+[
+ {
+  "id": "a8",
+  "w": 900,
+  "h": 900,
+  "diffs": [
+   {
+    "x": 0.572,
+    "y": 0.215,
+    "rx": 0.025,
+    "ry": 0.04,
+    "label": "Tie colour"
+   },
+   {
+    "x": 0.62,
+    "y": 0.27,
+    "rx": 0.022,
+    "ry": 0.022,
+    "label": "Lapel pin removed"
+   },
+   {
+    "x": 0.585,
+    "y": 0.925,
+    "rx": 0.045,
+    "ry": 0.055,
+    "label": "Sock colour"
+   }
+  ],
+  "credit": {
+   "by": "KCOMUNICATION",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Blogger_Alan_Cari%C3%B1o_attending_Par%C3%ADs_Fashion_Week..jpg",
+   "title": "Yellow suit, Paris Fashion Week"
+  }
+ },
+ {
+  "id": "a3",
+  "w": 675,
+  "h": 900,
+  "diffs": [
+   {
+    "x": 0.59,
+    "y": 0.28,
+    "rx": 0.095,
+    "ry": 0.08,
+    "label": "Hat bow removed"
+   },
+   {
+    "x": 0.465,
+    "y": 0.815,
+    "rx": 0.025,
+    "ry": 0.03,
+    "label": "Cross pendant removed"
+   },
+   {
+    "x": 0.5,
+    "y": 0.87,
+    "rx": 0.08,
+    "ry": 0.04,
+    "label": "Belt buckle turned silver"
+   }
+  ],
+  "credit": {
+   "by": "TellusFashion",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_Style_at_London_Fashion_Week_07.jpg",
+   "title": "Tricorn hat and navy dress, London"
+  }
+ },
+ {
+  "id": "a55",
+  "w": 574,
+  "h": 900,
+  "diffs": [
+   {
+    "x": 0.465,
+    "y": 0.245,
+    "rx": 0.03,
+    "ry": 0.065,
+    "label": "Scarf colour"
+   },
+   {
+    "x": 0.22,
+    "y": 0.505,
+    "rx": 0.065,
+    "ry": 0.04,
+    "label": "Skirt check colour"
+   },
+   {
+    "x": 0.68,
+    "y": 0.55,
+    "rx": 0.06,
+    "ry": 0.045,
+    "label": "Fuel tank colour"
+   }
+  ],
+  "credit": {
+   "by": "Max Thomson",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rhys_Jones_and_Judith_Baragwanath_1970s_2.jpg",
+   "title": "Motorcycle portrait, 1970s"
+  }
+ },
+ {
+  "id": "a9",
+  "w": 675,
+  "h": 900,
+  "diffs": [
+   {
+    "x": 0.24,
+    "y": 0.28,
+    "rx": 0.075,
+    "ry": 0.135,
+    "label": "Telephone box colour"
+   },
+   {
+    "x": 0.52,
+    "y": 0.125,
+    "rx": 0.065,
+    "ry": 0.035,
+    "label": "Cap colour"
+   },
+   {
+    "x": 0.765,
+    "y": 0.355,
+    "rx": 0.028,
+    "ry": 0.05,
+    "label": "Traffic cone removed"
+   }
+  ],
+  "credit": {
+   "by": "Philafrenzy",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:London_Fashion_Week_Men%27s_Strand_January_2017_05.jpg",
+   "title": "Striped trousers, London Fashion Week Men’s"
+  }
+ },
+ {
+  "id": "a11",
+  "w": 598,
+  "h": 900,
+  "diffs": [
+   {
+    "x": 0.225,
+    "y": 0.35,
+    "rx": 0.035,
+    "ry": 0.055,
+    "label": "Juice colour"
+   },
+   {
+    "x": 0.375,
+    "y": 0.56,
+    "rx": 0.075,
+    "ry": 0.06,
+    "label": "Bag pattern colour"
+   },
+   {
+    "x": 0.615,
+    "y": 0.125,
+    "rx": 0.05,
+    "ry": 0.05,
+    "label": "Hi-vis vest"
+   }
+  ],
+  "credit": {
+   "by": "Peter T from Brooklyn, NY, USA",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NY_Fashion_Week_2015_(21412569462).jpg",
+   "title": "Embellished shift dress, New York"
+  }
+ },
+ {
+  "id": "a10",
+  "w": 598,
+  "h": 900,
+  "diffs": [
+   {
+    "x": 0.32,
+    "y": 0.6,
+    "rx": 0.19,
+    "ry": 0.3,
+    "label": "Trouser colour"
+   },
+   {
+    "x": 0.53,
+    "y": 0.55,
+    "rx": 0.045,
+    "ry": 0.03,
+    "label": "Clutch colour"
+   },
+   {
+    "x": 0.35,
+    "y": 0.415,
+    "rx": 0.035,
+    "ry": 0.06,
+    "label": "Folder in the tote"
+   }
+  ],
+  "credit": {
+   "by": "Peter T from Brooklyn, NY, USA",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NY_Fashion_Week_2015_(21235335770).jpg",
+   "title": "Red trousers, New York Fashion Week"
+  }
+ },
+ {
+  "id": "a12",
+  "w": 598,
+  "h": 900,
+  "diffs": [
+   {
+    "x": 0.73,
+    "y": 0.48,
+    "rx": 0.11,
+    "ry": 0.25,
+    "label": "Denim dress colour"
+   },
+   {
+    "x": 0.48,
+    "y": 0.52,
+    "rx": 0.2,
+    "ry": 0.32,
+    "label": "Dress colour"
+   },
+   {
+    "x": 0.17,
+    "y": 0.7,
+    "rx": 0.14,
+    "ry": 0.12,
+    "label": "Bag colour"
+   }
+  ],
+  "credit": {
+   "by": "Peter T from Brooklyn, NY, USA",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_Fashion_Week_September_2016_(28969473384).jpg",
+   "title": "Column dresses, New York Fashion Week"
+  }
+ },
+ {
+  "id": "a34",
+  "w": 900,
+  "h": 600,
+  "diffs": [
+   {
+    "x": 0.6,
+    "y": 0.55,
+    "rx": 0.05,
+    "ry": 0.2,
+    "label": "Back dress colour"
+   },
+   {
+    "x": 0.29,
+    "y": 0.62,
+    "rx": 0.07,
+    "ry": 0.08,
+    "label": "Bodice colour"
+   },
+   {
+    "x": 0.05,
+    "y": 0.73,
+    "rx": 0.045,
+    "ry": 0.07,
+    "label": "Red top in the crowd"
+   }
+  ],
+  "credit": {
+   "by": "Ahmad Ardity",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Runway_show_pexels.jpg",
+   "title": "Yellow shift dress on the runway"
+  }
+ },
+ {
+  "id": "b0",
+  "w": 600,
+  "h": 900,
+  "diffs": [
+   {
+    "x": 0.6,
+    "y": 0.33,
+    "rx": 0.09,
+    "ry": 0.03,
+    "label": "Border colour"
+   },
+   {
+    "x": 0.5,
+    "y": 0.9,
+    "rx": 0.09,
+    "ry": 0.08,
+    "label": "Pleat colour"
+   },
+   {
+    "x": 0.2,
+    "y": 0.96,
+    "rx": 0.06,
+    "ry": 0.035,
+    "label": "Tassel colour"
+   }
+  ],
+  "credit": {
+   "by": "Abhinaba Basu",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Woman_wearing_sari_(39788385540).jpg",
+   "title": "Silk sari in blue and red"
+  }
+ },
+ {
+  "id": "b12",
+  "w": 717,
+  "h": 900,
+  "diffs": [
+   {
+    "x": 0.52,
+    "y": 0.335,
+    "rx": 0.09,
+    "ry": 0.028,
+    "label": "Belt colour"
+   },
+   {
+    "x": 0.33,
+    "y": 0.3,
+    "rx": 0.035,
+    "ry": 0.08,
+    "label": "Cape edge colour"
+   },
+   {
+    "x": 0.66,
+    "y": 0.47,
+    "rx": 0.04,
+    "ry": 0.05,
+    "label": "Cuff colour"
+   }
+  ],
+  "credit": {
+   "by": "Garlandinitiative",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_for_Taibo_Bacar_at_GTB_Fashion_Week_Lagos.jpg",
+   "title": "Green satin gown, Taibo Bacar, Lagos"
+  }
+ },
+ {
+  "id": "a21",
+  "w": 900,
+  "h": 600,
+  "diffs": [
+   {
+    "x": 0.5,
+    "y": 0.13,
+    "rx": 0.07,
+    "ry": 0.11,
+    "label": "Hair colour"
+   },
+   {
+    "x": 0.47,
+    "y": 0.48,
+    "rx": 0.035,
+    "ry": 0.12,
+    "label": "Shirt colour"
+   },
+   {
+    "x": 0.33,
+    "y": 0.17,
+    "rx": 0.05,
+    "ry": 0.08,
+    "label": "Street light colour"
+   }
+  ],
+  "credit": {
+   "by": "Dick Thomas Johnson from Tokyo, Japan",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Harajuku_Fashion_Street_Snap_(2018-01-08_18.18.47_by_Dick_Thomas_Johnson).jpg",
+   "title": "Green hair and clear umbrella, Harajuku"
+  }
+ },
+ {
+  "id": "b34",
+  "w": 615,
+  "h": 900,
+  "diffs": [
+   {
+    "x": 0.41,
+    "y": 0.85,
+    "rx": 0.05,
+    "ry": 0.05,
+    "label": "Sock colour"
+   },
+   {
+    "x": 0.44,
+    "y": 0.155,
+    "rx": 0.02,
+    "ry": 0.018,
+    "label": "Hat pom colour"
+   },
+   {
+    "x": 0.76,
+    "y": 0.33,
+    "rx": 0.022,
+    "ry": 0.045,
+    "label": "Tassel removed"
+   }
+  ],
+  "credit": {
+   "by": "Greenmind at English Wikipedia",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:QueensBandsPiper.jpg",
+   "title": "Piper in full tartan"
+  }
+ }
+]
