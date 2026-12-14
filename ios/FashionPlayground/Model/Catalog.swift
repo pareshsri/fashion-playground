@@ -18,10 +18,10 @@ struct LibCard: Codable, Identifiable, Hashable {
 }
 
 struct SpotDiff: Codable, Hashable {
-    let x: Double
-    let y: Double
-    let rx: Double
-    let ry: Double
+    let x: CGFloat
+    let y: CGFloat
+    let rx: CGFloat
+    let ry: CGFloat
     let label: String
 }
 
@@ -34,11 +34,11 @@ struct PhotoCredit: Codable, Hashable {
 
 struct SpotRound: Codable, Identifiable, Hashable {
     let id: String
-    let w: Double
-    let h: Double
+    let w: CGFloat
+    let h: CGFloat
     let diffs: [SpotDiff]
     let credit: PhotoCredit?
-    var aspect: Double { w / h }
+    var aspect: CGFloat { w / h }
 }
 
 struct TNSide: Codable, Hashable {

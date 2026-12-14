@@ -267,7 +267,7 @@ struct SpotView: View {
         guard phase == .playing, !over else { return }
         // Nearest difference whose (padded) ellipse contains the tap.
         var hit = -1
-        var best = Double.infinity
+        var best = CGFloat.infinity
         for (i, d) in R.diffs.enumerated() {
             let rx = (max(d.rx * w, 18) + 10) / w
             let ry = (max(d.ry * h, 18) + 10) / h
